@@ -19,7 +19,7 @@ Opening the record shows its configuration:
 | Entity Type | Home Page |
 | Action Type | URL |
 | Target Type | Internal |
-| Action Target | `https://trailsignup-f6b64eb2870155.lightning.force.com/lightning/search/agent` |
+| Action Target | `https://trailsignup-f6b64eb2870155.lightning.force.com/lightning/coworker` |
 
 When tapped from the Home Page, it opens the Agentforce "Ask" panel where users can type natural-language requests (e.g. *"What's changed with my enterprise accounts since last Wednesday?"*):
 
