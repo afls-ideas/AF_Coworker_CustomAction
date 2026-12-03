@@ -4,5 +4,5 @@
         <members>CustomAction_AFCoworker</members>
         <name>LifeSciConfigRecord</name>
     </types>
-    <version>66.0</version>
+    <version>68.0</version>
 </Package>

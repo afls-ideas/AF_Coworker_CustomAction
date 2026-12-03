@@ -4,7 +4,7 @@
         <dataType>TEXT</dataType>
         <fieldName>ActionTarget</fieldName>
         <hasBooleanValue>false</hasBooleanValue>
-        <textValue>https://trailsignup-f6b64eb2870155.lightning.force.com/lightning/coworker</textValue>
+        <textValue>https://YOUR-MY-DOMAIN.lightning.force.com/lightning/coworker</textValue>
     </fieldValues>
     <fieldValues>
         <dataType>PICKLIST</dataType>
@@ -65,7 +65,7 @@
         <hasBooleanValue>false</hasBooleanValue>
     </fieldValues>
     <isActive>true</isActive>
-    <isOrgLevel>false</isOrgLevel>
+    <isOrgLevel>true</isOrgLevel>
     <lifeSciConfigCategory>CustomAction</lifeSciConfigCategory>
     <masterLabel>AF Coworker</masterLabel>
 </LifeSciConfigRecord>
